@@ -13,9 +13,6 @@ spec:
       labels:
         app: sgb
     spec:
-      # Keep this demo app off the overloaded worker-3 node.
-      nodeSelector:
-        kubernetes.io/hostname: worker-1
       securityContext:
         runAsNonRoot: true
         runAsUser: 1000
